@@ -1,1 +1,2 @@
 print("saikhnaa")
+print("buynaa")
