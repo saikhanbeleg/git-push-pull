@@ -11,6 +11,7 @@ while True:
     elif c == 2:
         line.append("kill")
         print(line)
+        break
     elif c == 3:
         line.append("kiss")
         print(line)
